@@ -11,6 +11,8 @@
 ![HTTP](https://img.shields.io/badge/API-REST%20%2F%20JSON-FF9800)
 ![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-3DDC84)
 
+### 🚀 [Open the live demo](https://mdfarhadhossenimon.netlify.app/quiz/)
+
 </div>
 
 ---
@@ -27,7 +29,7 @@ This app was built as a **test-line assignment**. It fetches a full quiz (title,
 - 📊 **Progress bar** (`LinearProgressIndicator`) that fills as you go
 - ✅ **Automatic scoring**: +1 for every correct option
 - 🎉 **Result screen** with "Congratulations!", your score and a **Back to Home** button
-- ⚠️ **Error dialog** if the quiz can't be loaded
+- 📴 **Bundled sample quiz** of 10 Flutter questions, used when the API can't be reached
 
 ## 🔄 App Flow
 
@@ -48,6 +50,8 @@ Home Screen ──► Quiz Screen ──► Result Screen
 
 **API endpoint:** `https://api.jsonserve.com/Uw5CrX`
 
+> ⚠️ This API was offline when last checked in December 2026, so the app shows its sample quiz.
+
 ## 📂 Project Structure
 
 ```text
@@ -66,7 +70,8 @@ lib/
     ├── quiz_question_widget.dart  # Question, progress bar, options
     └── quiz_result_widget.dart    # Final score screen
 assets/
-└── quiz_image.png
+├── quiz_image.png
+└── sample_quiz.json               # Used when the API is offline
 ```
 
 ## 🚀 Getting Started
@@ -83,7 +88,7 @@ flutter pub get
 flutter run
 ```
 
-**Requirements:** Flutter SDK with Dart `^3.5.3` and an internet connection (questions are loaded online).
+**Requirements:** Flutter SDK with Dart `^3.5.3`.
 
 ## 🗺️ Ideas for Improvement
 

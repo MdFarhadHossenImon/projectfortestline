@@ -1,0 +1,307 @@
+{
+  "title": "Flutter Basics",
+  "topic": "Flutter and Dart",
+  "questions_count": 10,
+  "questions": [
+    {
+      "id": 1,
+      "description": "Which language are Flutter apps written in?",
+      "options": [
+        {
+          "id": 10,
+          "description": "Dart",
+          "question_id": 1,
+          "is_correct": true
+        },
+        {
+          "id": 11,
+          "description": "Kotlin",
+          "question_id": 1,
+          "is_correct": false
+        },
+        {
+          "id": 12,
+          "description": "Swift",
+          "question_id": 1,
+          "is_correct": false
+        },
+        {
+          "id": 13,
+          "description": "JavaScript",
+          "question_id": 1,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "description": "Which widget rebuilds when setState is called?",
+      "options": [
+        {
+          "id": 20,
+          "description": "StatelessWidget",
+          "question_id": 2,
+          "is_correct": false
+        },
+        {
+          "id": 21,
+          "description": "StatefulWidget",
+          "question_id": 2,
+          "is_correct": true
+        },
+        {
+          "id": 22,
+          "description": "InheritedTheme",
+          "question_id": 2,
+          "is_correct": false
+        },
+        {
+          "id": 23,
+          "description": "ConstWidget",
+          "question_id": 2,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "description": "Which widget places its children one below another?",
+      "options": [
+        {
+          "id": 30,
+          "description": "Row",
+          "question_id": 3,
+          "is_correct": false
+        },
+        {
+          "id": 31,
+          "description": "Stack",
+          "question_id": 3,
+          "is_correct": false
+        },
+        {
+          "id": 32,
+          "description": "Column",
+          "question_id": 3,
+          "is_correct": true
+        },
+        {
+          "id": 33,
+          "description": "Align",
+          "question_id": 3,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "description": "Which file lists the packages a Flutter app uses?",
+      "options": [
+        {
+          "id": 40,
+          "description": "main.dart",
+          "question_id": 4,
+          "is_correct": false
+        },
+        {
+          "id": 41,
+          "description": "AndroidManifest.xml",
+          "question_id": 4,
+          "is_correct": false
+        },
+        {
+          "id": 42,
+          "description": "Info.plist",
+          "question_id": 4,
+          "is_correct": false
+        },
+        {
+          "id": 43,
+          "description": "pubspec.yaml",
+          "question_id": 4,
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "description": "Which keyword waits for a Future to finish?",
+      "options": [
+        {
+          "id": 50,
+          "description": "await",
+          "question_id": 5,
+          "is_correct": true
+        },
+        {
+          "id": 51,
+          "description": "async",
+          "question_id": 5,
+          "is_correct": false
+        },
+        {
+          "id": 52,
+          "description": "yield",
+          "question_id": 5,
+          "is_correct": false
+        },
+        {
+          "id": 53,
+          "description": "late",
+          "question_id": 5,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "description": "Which function starts a Flutter app?",
+      "options": [
+        {
+          "id": 60,
+          "description": "startApp",
+          "question_id": 6,
+          "is_correct": false
+        },
+        {
+          "id": 61,
+          "description": "runApp",
+          "question_id": 6,
+          "is_correct": true
+        },
+        {
+          "id": 62,
+          "description": "launch",
+          "question_id": 6,
+          "is_correct": false
+        },
+        {
+          "id": 63,
+          "description": "initApp",
+          "question_id": 6,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "description": "Which widget gives a screen its app bar and body?",
+      "options": [
+        {
+          "id": 70,
+          "description": "Container",
+          "question_id": 7,
+          "is_correct": false
+        },
+        {
+          "id": 71,
+          "description": "MaterialApp",
+          "question_id": 7,
+          "is_correct": false
+        },
+        {
+          "id": 72,
+          "description": "Scaffold",
+          "question_id": 7,
+          "is_correct": true
+        },
+        {
+          "id": 73,
+          "description": "SafeArea",
+          "question_id": 7,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "description": "What does JSON stand for?",
+      "options": [
+        {
+          "id": 80,
+          "description": "Java Standard Object Notation",
+          "question_id": 8,
+          "is_correct": false
+        },
+        {
+          "id": 81,
+          "description": "Joined System Output Names",
+          "question_id": 8,
+          "is_correct": false
+        },
+        {
+          "id": 82,
+          "description": "JavaScript Ordered Nodes",
+          "question_id": 8,
+          "is_correct": false
+        },
+        {
+          "id": 83,
+          "description": "JavaScript Object Notation",
+          "question_id": 8,
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "description": "Which HTTP method is normally used to read data?",
+      "options": [
+        {
+          "id": 90,
+          "description": "GET",
+          "question_id": 9,
+          "is_correct": true
+        },
+        {
+          "id": 91,
+          "description": "POST",
+          "question_id": 9,
+          "is_correct": false
+        },
+        {
+          "id": 92,
+          "description": "PUT",
+          "question_id": 9,
+          "is_correct": false
+        },
+        {
+          "id": 93,
+          "description": "DELETE",
+          "question_id": 9,
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "description": "Which command installs a Flutter project's packages?",
+      "options": [
+        {
+          "id": 100,
+          "description": "flutter doctor",
+          "question_id": 10,
+          "is_correct": false
+        },
+        {
+          "id": 101,
+          "description": "flutter pub get",
+          "question_id": 10,
+          "is_correct": true
+        },
+        {
+          "id": 102,
+          "description": "flutter clean",
+          "question_id": 10,
+          "is_correct": false
+        },
+        {
+          "id": 103,
+          "description": "flutter create",
+          "question_id": 10,
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}
